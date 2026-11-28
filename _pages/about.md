@@ -31,9 +31,9 @@ I am a <b>Senior Researcher</b> at the <b>University of Turku</b>, Finland, and 
 
 <aside class="academic-callout academic-callout--news" aria-labelledby="latest-news-title">
   <p class="academic-callout__eyebrow">News &amp; latest publication</p>
-  <h2 id="latest-news-title">Physical Appearance and Elections</h2>
-  <p>With Outi Sarpila, published in <i>Political Psychology</i> 45(3), pp. 623–642.</p>
-  <p><a class="academic-callout__link" href="https://onlinelibrary.wiley.com/doi/10.1111/pops.12940">Read the article</a></p>
+  <h2 id="latest-news-title">Informational Framing and Public Preferences for Funding High-Cost Cancer Medicines in Finland</h2>
+  <p>With Katri Aaltonen and Mikko Niemelä, accepted in <i>Social Science and Medicine</i>.</p>
+  <p><a class="academic-callout__link" href="https://github.com/hbahamonde/Fimea/blob/main/Fimea_paper.pdf?raw=1">Read the paper</a></p>
   <p class="academic-callout__note">I am not currently accepting PhD students.</p>
 </aside>
 

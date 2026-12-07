@@ -33,7 +33,7 @@ I am a <b>Senior Researcher</b> at the <b>University of Turku</b>, Finland, and 
   <p class="academic-callout__eyebrow">News &amp; latest publication</p>
   <h2 id="latest-news-title">Informational Framing and Public Preferences for Funding High-Cost Cancer Medicines in Finland</h2>
   <p>With Katri Aaltonen and Mikko Niemelä, forthcoming in <i>Social Science and Medicine</i>.</p>
-  <p><a class="academic-callout__link" href="https://github.com/hbahamonde/Fimea/blob/main/Bahamonde_Niemela_Aaltonen.pdf?raw=1">Read the paper</a></p>
+  <p><a class="academic-callout__link" href="https://doi.org/10.1016/j.socscimed.2026.120112">Read the paper</a></p>
   <p class="academic-callout__note">I am not currently accepting PhD students.</p>
 </aside>
 

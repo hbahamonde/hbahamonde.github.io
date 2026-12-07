@@ -19,7 +19,7 @@ redirect_from:
 
 <h2 id="peer-reviewed">Peer-Reviewed Articles</h2>
 
-- Katri Aaltonen, Hector Bahamonde, and Mikko Niemelä (2026). "Informational Framing and Public Preferences for Funding High-Cost Cancer Medicines in Finland." *Social Science and Medicine*. Forthcoming. <br/> [[Paper]](https://github.com/hbahamonde/Fimea/blob/main/Bahamonde_Niemela_Aaltonen.pdf?raw=1)
+- Katri Aaltonen, Hector Bahamonde, and Mikko Niemelä (2026). "Informational Framing and Public Preferences for Funding High-Cost Cancer Medicines in Finland." *Social Science and Medicine*. Forthcoming. <br/> [[Paper]](https://doi.org/10.1016/j.socscimed.2026.120112)
 
 - Hector Bahamonde and Outi Sarpila (2024). "Physical Appearance and Elections: An Inequality Perspective." *Political Psychology* 45.3, pp. 623-642. <br/> [[Paper]](https://doi.org/10.1111/pops.12940) 
 

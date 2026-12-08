@@ -62,7 +62,7 @@ My dissertation argues that sectoral economic conflicts fostered state-building 
 
 ## Metrics
 
-<img src="https://seafile.utu.fi/f/0ab7f436aed04017bdf4/?dl=1" alt="gscholar"  style="width:800px;height:600;;border:0;">
+<img src="https://www.icloud.com/iclouddrive/0f3aEbLmShyiXc25btZqkhCWg#scholar%5Fcitations" alt="gscholar"  style="width:800px;height:600;;border:0;">
 
 
 ---

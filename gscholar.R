@@ -18,20 +18,20 @@ p = ggplot(cit,aes(x=year,y=cites))+
   annotate('text',label=format(Sys.time(), "%Y-%m-%d"),x=-Inf,y=Inf,vjust=1.5,hjust=-0.05,size=3,colour='gray')  + 
   theme_classic() +
   theme(#axis.text.y   = element_text(size=14),
-        #axis.text.x   = element_text(size=14),
-        #axis.title.y  = element_text(size=14),
-        #axis.title.x  = element_text(size=14),
-        #panel.background = element_blank(),
-        #panel.grid.major = element_blank(), 
-        #panel.grid.minor = element_blank(),
-        #axis.line = element_line(colour = "black"),
-        panel.border = element_rect(colour = "black", fill=NA, size=1)
+    #axis.text.x   = element_text(size=14),
+    #axis.title.y  = element_text(size=14),
+    #axis.title.x  = element_text(size=14),
+    #panel.background = element_blank(),
+    #panel.grid.major = element_blank(), 
+    #panel.grid.minor = element_blank(),
+    #axis.line = element_line(colour = "black"),
+    panel.border = element_rect(colour = "black", fill=NA, size=1)
   ) +
   ggtitle("Google Scholar Citations (updated daily)")
-  
+
 # p
 
-png("/Users/hectorbahamonde/Seafile/gscholar/scholar_citations.png",width=2200,height=1000,res=250)
+#png("/Users/hectorbahamonde/Seafile/gscholar/scholar_citations.png",width=2200,height=1000,res=250)
+png("/Users/hectorbahamonde/Documents/scholar_citations.png",width=2200,height=1000,res=250)
 print(p)
 dev.off()
-# https://www.dropbox.com/s/hlroz3qjeyrwmta/scholar_citations.png?dl=0

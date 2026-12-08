@@ -32,6 +32,7 @@ p = ggplot(cit,aes(x=year,y=cites))+
 # p
 
 #png("/Users/hectorbahamonde/Seafile/gscholar/scholar_citations.png",width=2200,height=1000,res=250)
-png("/Users/hectorbahamonde/Documents/scholar_citations.png",width=2200,height=1000,res=250)
+png("/Users/hectorbahamonde/Library/CloudStorage/GoogleDrive-bahamondeh@gmail.com/My Drive/GoogleScholar/scholar_citations.png",width=2200,height=1000,res=250)
 print(p)
 dev.off()
+

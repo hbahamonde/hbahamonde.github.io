@@ -19,22 +19,22 @@ redirect_from:
 
 <h2 id="peer-reviewed">Peer-Reviewed Articles</h2>
 
-- Katri Aaltonen, Hector Bahamonde, and Mikko Niemelä (2026). "Informational Framing and Public Preferences for Funding High-Cost Cancer Medicines in Finland." *Social Science and Medicine*. Forthcoming. <br/> [[Paper]](https://doi.org/10.1016/j.socscimed.2026.120112)
+- Katri Aaltonen, Hector Bahamonde, and Mikko Niemelä (2026). "[Informational Framing and Public Preferences for Funding High-Cost Cancer Medicines in Finland](https://doi.org/10.1016/j.socscimed.2026.120112)." *Social Science and Medicine*. Forthcoming.
 
-- Hector Bahamonde and Outi Sarpila (2024). "Physical Appearance and Elections: An Inequality Perspective." *Political Psychology* 45.3, pp. 623-642. <br/> [[Paper]](https://doi.org/10.1111/pops.12940) 
+- Hector Bahamonde and Outi Sarpila (2024). "[Physical Appearance and Elections: An Inequality Perspective](https://doi.org/10.1111/pops.12940)." *Political Psychology* 45.3, pp. 623-642.
 
-- Hector Bahamonde and Andrea Canales (2022). "Electoral Risk and Vote Buying, Introducing Prospect Theory to the Experimental Study of Clientelism." *Electoral Studies*. Forthcoming. <br/> [[Paper]](https://doi.org/10.1016/j.electstud.2022.102497)
+- Hector Bahamonde and Andrea Canales (2022). "[Electoral Risk and Vote Buying, Introducing Prospect Theory to the Experimental Study of Clientelism](https://doi.org/10.1016/j.electstud.2022.102497)." *Electoral Studies*. Forthcoming.
 
 
--  Hector Bahamonde (2022). "Still for Sale: The Micro-Dynamics of Vote Selling in the United States, Evidence from a List Experiment." *Acta Politica* 57.1, pp. 73-95. <br/> [[Paper]](https://doi.org/10.1057/s41269-020-00174-4) [[Data]](https://github.com/hbahamonde/Replication_Materials/tree/master/AP_2020)
+-  Hector Bahamonde (2022). "[Still for Sale: The Micro-Dynamics of Vote Selling in the United States, Evidence from a List Experiment](https://doi.org/10.1057/s41269-020-00174-4)." *Acta Politica* 57.1, pp. 73-95. <br/> [[Data]](https://github.com/hbahamonde/Replication_Materials/tree/master/AP_2020)
 
--  Hector Bahamonde and Mart Trasberg (2021). "Inclusive Institutions, Unequal Outcomes: Democracy, State Capacity, and Income Inequality." *European Journal of Political Economy* 70. May, pp. 102048. <br/> [[Paper]](https://doi.org/10.1016/j.ejpoleco.2021.102048) [[Cumulative Census Data]](https://github.com/hbahamonde/Inequality_State_Capacity/raw/main/Bahamonde_Trasberg_%20Cumulative%20census_Replication_Data.dta) [[Media coverage (NYT)]](https://www.nytimes.com/2021/08/04/opinion/biden-eviction-covid-democrats.html)
+-  Hector Bahamonde and Mart Trasberg (2021). "[Inclusive Institutions, Unequal Outcomes: Democracy, State Capacity, and Income Inequality](https://doi.org/10.1016/j.ejpoleco.2021.102048)." *European Journal of Political Economy* 70. May, pp. 102048. <br/> [[Cumulative Census Data]](https://github.com/hbahamonde/Inequality_State_Capacity/raw/main/Bahamonde_Trasberg_%20Cumulative%20census_Replication_Data.dta) [[Media coverage (NYT)]](https://www.nytimes.com/2021/08/04/opinion/biden-eviction-covid-democrats.html)
 
-- Felix Modrego, Andrea Canales, and Hector Bahamonde (2020). "Employment Effects of COVID-19 Across Chilean Regions: An Application of the Translog Cost Function." *Regional Science Policy & Practice* 12.6, pp. 1151-1167. <br/> [[Paper]](https://doi.org/10.1111/rsp3.12337)
+- Felix Modrego, Andrea Canales, and Hector Bahamonde (2020). "[Employment Effects of COVID-19 Across Chilean Regions: An Application of the Translog Cost Function](https://doi.org/10.1111/rsp3.12337)." *Regional Science Policy & Practice* 12.6, pp. 1151-1167.
 
-- Hector Bahamonde (2018). "Aiming Right at You: Group versus Individual Clientelistic Targeting in Brazil." *Journal of Politics in Latin America* 10.2, pp. 41-76. <br/> [[Paper]](https://doi.org/10.1177/1866802X1801000202) [[Data]](https://github.com/hbahamonde/Replication_Materials/tree/master/JPLA_2018)
+- Hector Bahamonde (2018). "[Aiming Right at You: Group versus Individual Clientelistic Targeting in Brazil](https://doi.org/10.1177/1866802X1801000202)." *Journal of Politics in Latin America* 10.2, pp. 41-76. <br/> [[Data]](https://github.com/hbahamonde/Replication_Materials/tree/master/JPLA_2018)
 
-- Juan Pablo Luna et al. (2011). "El Secreto de mi Exito: Parte II. Los Caminos a Vaparaiso en 2009." *Revista de Ciencia Política* 31.2, pp. 285-310. <br/> [[Paper]](https://scielo.conicyt.cl/pdf/revcipol/v31n2/art07.pdf)
+- Juan Pablo Luna et al. (2011). "[El Secreto de mi Exito: Parte II. Los Caminos a Vaparaiso en 2009](https://scielo.conicyt.cl/pdf/revcipol/v31n2/art07.pdf)." *Revista de Ciencia Política* 31.2, pp. 285-310.
 
 
 <h2 id="under-review">Submitted, Under Review, and Revise and Resubmit</h2>
@@ -47,7 +47,7 @@ redirect_from:
 
 - Outi Sarpila and Hector Bahamonde. "[Atypical looks, unequal votes? Gendered electoral inequality in a natural experiment](https://github.com/hbahamonde/Physical/raw/refs/heads/main/Ambiguity/Ambiguity.pdf)." **Work in progress**.
 
-- Nayssa Alejandra Marín Díaz, Andrea Canales and Héctor Bahamonde. "Faces or Facts? Experimental Evidence on Time Pressure, Information Costs, and Gender Bias in Electoral Choice." **Work in progress**. <br/> [[Download latest version]](https://github.com/hbahamonde/elections_colombia/raw/refs/heads/main/conjoint_project/visual_conjoint_design.pdf)
+- Nayssa Alejandra Marín Díaz, Andrea Canales and Héctor Bahamonde. "[Faces or Facts? Experimental Evidence on Time Pressure, Information Costs, and Gender Bias in Electoral Choice](https://github.com/hbahamonde/elections_colombia/raw/refs/heads/main/conjoint_project/visual_conjoint_design.pdf)." **Work in progress**.
 
 - Hector Bahamonde, Andrea Canales, Inga Saikkonen, Mart Trasberg. "[Losers, Delegation, and the Ideological Valence of Expertise: Evidence from Finland](https://raw.githubusercontent.com/hbahamonde/democratic_backsliding/main/2025/Dem_Backsliding_2.pdf)." **In preparation**.
 

@@ -62,7 +62,7 @@ redirect_from:
 - Hector Bahamonde and Aki Koivula. "Far-right Support in Finland: Bringing Income Inequality Back." **Work in progress**.
 
 
-- Hector Bahamonde. "Illiberal Democrats: The 2016 United States Presidential Election as a Critical Juncture, a Conjoint Experiment." <br/> [[Abstract]](https://www.hectorbahamonde.com)
+- Hector Bahamonde. "Illiberal Democrats: The 2016 United States Presidential Election as a Critical Juncture, a Conjoint Experiment."
 
 
 

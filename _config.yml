@@ -164,6 +164,7 @@ exclude:
   - assets/js/vendor
   - config
   - gulpfile.js
+  - gscholar_publish.sh
   - log
   - node_modules
   - package.json

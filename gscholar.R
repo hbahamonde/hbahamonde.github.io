@@ -32,7 +32,11 @@ p = ggplot(cit,aes(x=year,y=cites))+
 # p
 
 #png("/Users/hectorbahamonde/Seafile/gscholar/scholar_citations.png",width=2200,height=1000,res=250)
-png("/Users/hectorbahamonde/Library/CloudStorage/GoogleDrive-bahamondeh@gmail.com/My Drive/GoogleScholar/scholar_citations.png",width=2200,height=1000,res=250)
+#png("/Users/hectorbahamonde/Library/CloudStorage/GoogleDrive-bahamondeh@gmail.com/My Drive/GoogleScholar/scholar_citations.png",width=2200,height=1000,res=250)
+
+# gscholar_publish.sh sets GSCHOLAR_OUT and publishes the figure to the website daily.
+out <- Sys.getenv("GSCHOLAR_OUT", "scholar_citations.png")
+png(out,width=2200,height=1000,res=250)
 print(p)
 dev.off()
 

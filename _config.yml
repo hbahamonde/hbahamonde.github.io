@@ -166,6 +166,7 @@ exclude:
   - config
   - gulpfile.js
   - gscholar_publish.sh
+  - gscholar_metrics.R
   - log
   - node_modules
   - package.json

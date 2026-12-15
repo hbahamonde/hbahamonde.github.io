@@ -1,0 +1,77 @@
+<!-- Scholarly metrics, updated daily by gscholar_publish.sh (data: metrics.json on the gscholar branch). Hidden until the data loads. -->
+<div class="scholar-metrics" id="scholar-metrics" hidden>
+  <div class="scholar-metrics__tiles">
+    <div class="scholar-metrics__tile"><span class="scholar-metrics__label">Citations</span><span class="scholar-metrics__value" data-gs="citations"></span><span class="scholar-metrics__sub" data-oa="citations"></span></div>
+    <div class="scholar-metrics__tile"><span class="scholar-metrics__label">h-index</span><span class="scholar-metrics__value" data-gs="h_index"></span><span class="scholar-metrics__sub" data-oa="h_index"></span></div>
+    <div class="scholar-metrics__tile"><span class="scholar-metrics__label">i10-index</span><span class="scholar-metrics__value" data-gs="i10_index"></span><span class="scholar-metrics__sub" data-oa="i10_index"></span></div>
+    <div class="scholar-metrics__tile"><span class="scholar-metrics__label">Publications</span><span class="scholar-metrics__value" data-gs="publications"></span><span class="scholar-metrics__sub" data-oa="publications"></span></div>
+  </div>
+  <p class="scholar-metrics__note">Large figures: <a href="https://scholar.google.com/citations?user=3FHDoL0AAAAJ&amp;hl=en">Google Scholar</a>. Small figures: <a href="https://openalex.org/authors/A5056411671">OpenAlex</a>. Updated daily; last update <span data-updated></span>.</p>
+  <div class="scholar-metrics__legend" aria-hidden="true">
+    <span><i class="scholar-metrics__swatch"></i>Google Scholar</span>
+    <span><i class="scholar-metrics__swatch scholar-metrics__swatch--oa"></i>OpenAlex</span>
+  </div>
+  <div class="scholar-metrics__charts">
+    <figure class="scholar-metrics__chart"><figcaption>Citations (cumulative)</figcaption><div class="scholar-metrics__canvas"><canvas id="scholar-metrics-citations" role="img"></canvas></div></figure>
+    <figure class="scholar-metrics__chart"><figcaption>h-index</figcaption><div class="scholar-metrics__canvas"><canvas id="scholar-metrics-h_index" role="img"></canvas></div></figure>
+    <figure class="scholar-metrics__chart"><figcaption>i10-index</figcaption><div class="scholar-metrics__canvas"><canvas id="scholar-metrics-i10_index" role="img"></canvas></div></figure>
+  </div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script>
+{% raw %}
+(function () {
+  var URL = 'https://raw.githubusercontent.com/hbahamonde/hbahamonde.github.io/gscholar/metrics.json';
+  var root = document.getElementById('scholar-metrics');
+  if (!root || !window.fetch) return;
+  var GS = '#287b91', OA = '#c4622d', INK = '#66717a', GRID = '#e8ecee';
+  var NAMES = { citations: 'citations', h_index: 'h-index', i10_index: 'i10-index' };
+
+  function last(values) {
+    for (var i = values.length - 1; i >= 0; i--) if (values[i] !== null) return values[i];
+    return null;
+  }
+
+  fetch(URL, { cache: 'no-cache' })
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function (d) {
+      var gs = d.current.google_scholar, oa = d.current.openalex;
+      root.querySelectorAll('[data-gs]').forEach(function (el) { el.textContent = gs[el.dataset.gs]; });
+      root.querySelectorAll('[data-oa]').forEach(function (el) { el.textContent = 'OpenAlex: ' + oa[el.dataset.oa]; });
+      root.querySelector('[data-updated]').textContent = d.updated;
+      root.hidden = false;
+      if (!window.Chart) return;
+
+      Object.keys(NAMES).forEach(function (key) {
+        var canvas = document.getElementById('scholar-metrics-' + key);
+        var s = d.series[key];
+        var points = function (v) { return v.filter(function (x) { return x !== null; }).length; };
+        canvas.setAttribute('aria-label', 'Google Scholar ' + NAMES[key] + ' over time, now ' + last(s.google_scholar) +
+          '; OpenAlex ' + NAMES[key] + ' from ' + d.years[0] + ' to ' + d.years[d.years.length - 1] + ', now ' + last(s.openalex) + '.');
+        new Chart(canvas, {
+          type: 'line',
+          data: {
+            labels: d.years,
+            datasets: [
+              { label: 'Google Scholar', data: s.google_scholar, borderColor: GS, backgroundColor: GS, borderWidth: 2,
+                pointRadius: points(s.google_scholar) <= 3 ? 4 : 0, pointHoverRadius: 4, spanGaps: true, tension: 0 },
+              { label: 'OpenAlex', data: s.openalex, borderColor: OA, backgroundColor: OA, borderWidth: 2, borderDash: [4, 3],
+                pointRadius: points(s.openalex) <= 3 ? 4 : 0, pointHoverRadius: 4, spanGaps: true, tension: 0 }
+            ]
+          },
+          options: {
+            responsive: true, maintainAspectRatio: false,
+            interaction: { mode: 'index', intersect: false },
+            plugins: { legend: { display: false } },
+            scales: {
+              x: { grid: { display: false }, ticks: { color: INK, font: { size: 11 }, maxRotation: 0, autoSkip: true, maxTicksLimit: 6 } },
+              y: { beginAtZero: true, grid: { color: GRID }, ticks: { color: INK, font: { size: 11 }, precision: 0, maxTicksLimit: 5 } }
+            }
+          }
+        });
+      });
+    })
+    .catch(function () { root.hidden = true; });
+})();
+{% endraw %}
+</script>

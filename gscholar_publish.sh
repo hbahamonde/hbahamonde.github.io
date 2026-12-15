@@ -1,8 +1,10 @@
 #!/bin/bash
-# Regenerates the Google Scholar citations plot (gscholar.R) once a day and
-# publishes it to the `gscholar` branch of this repository. The home page
-# loads it from:
+# Regenerates the Google Scholar citations plot (gscholar.R) and the scholarly
+# metrics (gscholar_metrics.R) once a day and publishes them to the `gscholar`
+# branch of this repository. The home page loads them from:
 #   https://raw.githubusercontent.com/hbahamonde/hbahamonde.github.io/gscholar/scholar_citations.png
+#   https://raw.githubusercontent.com/hbahamonde/hbahamonde.github.io/gscholar/metrics.json
+# metrics_history.csv on that branch keeps one row per source per day.
 #
 # Run hourly by ~/Library/LaunchAgents/com.hectorbahamonde.gscholar.plist.
 # It does real work only on the first successful run of each day; if Google
@@ -43,13 +45,32 @@ if [ ! -s "$WORK/$FILE" ] || [ "$(wc -c < "$WORK/$FILE")" -lt 10000 ]; then
   exit 1
 fi
 
-# 2. Publish it as the only file of a single fresh commit on the branch,
-#    replacing the previous one, so the repository does not grow every day.
-blob=$(git hash-object -w "$WORK/$FILE")
-tree=$(printf '100644 blob %s\t%s\n' "$blob" "$FILE" | git mktree)
-commit=$(git commit-tree "$tree" -m "Google Scholar citations, $TODAY")
+# 2. Update the metrics. If this fails (Scholar or OpenAlex down), the previous
+#    metrics files are published again and the next hourly run retries.
+RAW="https://raw.githubusercontent.com/hbahamonde/hbahamonde.github.io/$BRANCH"
+if [ ! -s "$WORK/metrics_history.csv" ]; then
+  curl -fsSL "$RAW/metrics_history.csv" -o "$WORK/metrics_history.csv" || rm -f "$WORK/metrics_history.csv"
+fi
+metrics_ok=1
+if ! GSCHOLAR_DIR="$WORK" Rscript "$SCRIPT_DIR/gscholar_metrics.R"; then
+  metrics_ok=0
+  echo "metrics update failed; publishing the previous metrics" >&2
+fi
+
+# 3. Publish the files as a single fresh commit on the branch, replacing the
+#    previous one, so the repository does not grow every day.
+entries=""
+for f in "$FILE" metrics.json metrics_history.csv; do
+  [ -s "$WORK/$f" ] || continue
+  blob=$(git hash-object -w "$WORK/$f")
+  entries+="$(printf '100644 blob %s\t%s' "$blob" "$f")"$'\n'
+done
+tree=$(printf '%s' "$entries" | git mktree)
+commit=$(git commit-tree "$tree" -m "Google Scholar citations and metrics, $TODAY")
 git push -q --force "$REPO_URL" "$commit:refs/heads/$BRANCH"
 git gc -q --prune=now
 
-echo "$TODAY" > "$STAMP"
+if [ "$metrics_ok" = 1 ]; then
+  echo "$TODAY" > "$STAMP"
+fi
 echo "published $commit"

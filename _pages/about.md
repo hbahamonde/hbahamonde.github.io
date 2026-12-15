@@ -32,7 +32,7 @@ I am a <b>Project Researcher</b> at <b>Åbo Akademi University</b>, working in t
 <aside class="academic-callout academic-callout--news" aria-labelledby="latest-news-title">
   <p class="academic-callout__eyebrow">News &amp; latest publication</p>
   <h2 id="latest-news-title"><a href="https://doi.org/10.1016/j.socscimed.2026.120112">Informational Framing and Public Preferences for Funding High-Cost Cancer Medicines in Finland</a></h2>
-  <p>With Katri Aaltonen and Mikko Niemelä, forthcoming in <i>Social Science and Medicine</i>.</p>
+  <p>With Mikko Niemelä and Katri Aaltonen, forthcoming in <i>Social Science and Medicine</i>.</p>
   <p class="academic-callout__note">I am not currently accepting PhD students.</p>
 </aside>
 

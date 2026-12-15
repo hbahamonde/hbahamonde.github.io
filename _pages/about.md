@@ -50,6 +50,7 @@ My dissertation argues that sectoral economic conflicts fostered state-building 
   <h2 id="contact-title">Get in touch</h2>
   <p>University of Turku, Finland</p>
   <p><a href="mailto:hector.bahamonde@utu.fi">hector.bahamonde@utu.fi</a><br>
+  <a href="mailto:hector.bahamonde@abo.fi">hector.bahamonde@abo.fi</a><br>
   <a href="https://www.hectorbahamonde.com/">www.HectorBahamonde.com</a></p>
   <p><a class="academic-callout__link" href="https://www.hectorbahamonde.com/resources/">Schedule an appointment</a></p>
 </aside>

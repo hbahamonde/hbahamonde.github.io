@@ -1,0 +1,32 @@
+{
+  "updated": "2027-01-02",
+  "current": {
+    "google_scholar": {
+      "citations": 155,
+      "h_index": 7,
+      "i10_index": 7,
+      "publications": 16
+    },
+    "openalex": {
+      "citations": 107,
+      "h_index": 6,
+      "i10_index": 4,
+      "publications": 12
+    }
+  },
+  "years": [2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026, 2027],
+  "series": {
+    "citations": {
+      "google_scholar": [2, 2, 3, 3, 7, 7, 9, 19, 42, 63, 87, 117, 152, 155],
+      "openalex": [null, null, null, null, null, 1, 3, 9, 26, 42, 57, 84, 107, 107]
+    },
+    "h_index": {
+      "google_scholar": [null, null, null, null, null, null, null, null, null, null, null, null, 7, 7],
+      "openalex": [null, null, null, null, null, 1, 1, 3, 3, 3, 4, 6, 6, 6]
+    },
+    "i10_index": {
+      "google_scholar": [null, null, null, null, null, null, null, null, null, null, null, null, 7, 7],
+      "openalex": [null, null, null, null, null, 0, 0, 0, 1, 2, 2, 2, 4, 4]
+    }
+  }
+}
